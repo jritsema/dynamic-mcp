@@ -4,9 +4,15 @@ This skill teaches an agent how to leverage a registry of MCP server tools witho
 
 ## Usage
 
-This skill requires that you have your list of configured MCP servers in an [mcp-cli compatible compose.yml file](https://github.com/jritsema/mcp-cli?tab=readme-ov-file#how).
+The skill requires these two CLIs:
 
-You can [put the config file in multiple locations](https://github.com/jritsema/mcp-cli?tab=readme-ov-file#usage), however, by default it lives in `~/.config/mcp/mcp-compose.yml`.
+- [mcp-cli](https://github.com/jritsema/mcp-cli)
+
+- [mcp tools](https://github.com/f/mcptools)
+
+`mcp-cli` requires that you configure your MCP servers in an [mcp-cli compose.yml](https://github.com/jritsema/mcp-cli?tab=readme-ov-file#how) file.
+
+You can put the config file in [multiple locations](https://github.com/jritsema/mcp-cli?tab=readme-ov-file#usage), however, by default it lives in `~/.config/mcp/mcp-compose.yml`.
 
 I think there are a number of advantages of using this format:
 
